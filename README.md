@@ -8,4 +8,4 @@ Config is a modified init.cpp pinmapping case 56 "Bear Cub", adds default pins f
 
 Speeduino.ini for TunerStudio is Case 56, changed name to SwagPrincess NB1 PNP
 
-<img src="pictures/board.png" alt="" width="500"/>
+<img src="pictures/board.jpg" alt="" width="500"/>
